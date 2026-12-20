@@ -1,0 +1,3 @@
+{
+  "run": "cd \"/home/modern-coaching-institute-application\" && quarks run"
+}
